@@ -2,3 +2,4 @@ packages:
   - "packages/*"
   - "playgrounds/*"
   - "templates/*"
+trustLockfile: true
